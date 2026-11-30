@@ -37,7 +37,7 @@ The project also looks at an important question: Does a high accuracy score actu
 
 - Single review prediction
 - Bulk CSV review analysis
-- Frustrated / Not Frustrated OR (Satisfied/ Not Satisfied) classification
+- Satisfied/Not Satisfied Classification
 - Confidence scores
 - Frustration keyword highlighting
 - Streamlit web interface
